@@ -1,28 +1,48 @@
-<h1 align="center">Hi 👋, I'm Rakibull Hasan Ovi</h1>
-<h3 align="center">A passionate frontend Flutter developer from Bangladesh.</h3>
-<img align="right" alt="Coding" width="400" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif">
+# Hi, I’m Rakibull Hasan Ovi 🎬
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rakibullhasanovi&label=Profile%20views&color=0e75b6&style=flat" alt="rakibullhasanovi" /> </p>
+**Video Editor & Storyteller | Faceless YouTube · CashCow · Documentary**
 
-- 🔭 I’m currently working on **Client Projects**
+📍 Dhaka, Bangladesh · Available for freelance work, worldwide (remote)
 
-- 🌱 I’m currently learning about **Figma**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge)](https://rakibullportfolio.netlify.app)
+[![YouTube](https://img.shields.io/badge/YouTube-Curionexia-red?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@curionexiax)
+[![Email](https://img.shields.io/badge/Email-Hire_Me-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibulhassanovi123@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801991896271)
 
-- 📫 How to reach me **rakibulhassanovi123@gmail.com** either this is my WhatsApp number **01991896271**
+## About Me
 
-- ⚡ Fun fact **I am funny**
+I’m a CSE student at Southeast University and a video editor with 14+ months of agency experience. I research real footage, interpret scripts and craft stories that keep viewers watching.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rakibull hasan ovi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rakibull hasan ovi" height="30" width="40" /></a>
-<a href="https://fb.com/md rakibul hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="md rakibul hasan" height="30" width="40" /></a>
-<a href="https://instagram.com/md_rakibull_hasan_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="md_rakibull_hasan_" height="30" width="40" /></a>
-<a href="https://discord.gg/STROE#3283" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="STROE#3283" height="30" width="40" /></a>
-</p>
+## What I Edit
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- **Faceless content:** voiceover-driven YouTube videos built for watch time.
+- **CashCow videos:** product reviews, factory tours and “How it’s made” content.
+- **Documentaries:** story-driven edits grounded in real footage.
+- **Controversy & drama:** high-paced celebrity and royal family content.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rakibullhasanovi&show_icons=true&locale=en&layout=compact" alt="rakibullhasanovi" /></p>
+## Tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rakibullhasanovi&show_icons=true&locale=en" alt="rakibullhasanovi" /></p>
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square)
+![After Effects](https://img.shields.io/badge/After_Effects-7A5CFA?style=flat-square)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square)
+
+## Featured Work
+
+| Client Project 1 | Client Project 2 | Client Project 3 |
+| :---: | :---: | :---: |
+| [![Client project 1](https://img.youtube.com/vi/X9lccZw9y2s/hqdefault.jpg)](https://www.youtube.com/watch?v=X9lccZw9y2s) | [![Client project 2](https://img.youtube.com/vi/YnIISCWQ6s8/hqdefault.jpg)](https://www.youtube.com/watch?v=YnIISCWQ6s8) | [![Client project 3](https://img.youtube.com/vi/1NbKXTFVgoI/hqdefault.jpg)](https://www.youtube.com/watch?v=1NbKXTFVgoI) |
+
+▶️ [Watch my showreel](https://drive.google.com/file/d/1CTz5V1FW23HR0-hmfhIIxa1E__TbIQpU/view)
+
+## Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| Creative Video Editor | Motion Pro Studio (Remote) | Mar 2026 – Present |
+| Manager, Script Writer, Voice Generator & Video Editor | CN IT Studio (Remote) | Jan 2026 – Present |
+| Creative Video Editor | SceneCraft IT (Remote) | Mar 2025 – Dec 2025 |
+| Freelance Video Editor | Independent Clients | Ongoing |
+
+## Let’s Work Together
+
+Have a video idea? [Email me](mailto:rakibulhassanovi123@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/rakibullhasanovi).
