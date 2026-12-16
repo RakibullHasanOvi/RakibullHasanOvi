@@ -1,5 +1,6 @@
-<img width="1200" height="160" alt="workflow" src="https://github.com/user-attachments/assets/d1d6a0f6-688b-4acd-b1ad-35b917b5bd3a" />
 <img width="1200" height="360" alt="banner" src="https://github.com/user-attachments/assets/295bebac-ac50-413e-af92-3a32a6db9a29" />
+
+
 📍 Dhaka, Bangladesh · Available for freelance work, worldwide (remote)
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge)](https://rakibullportfolio.netlify.app)
@@ -19,8 +20,9 @@ I’m a CSE student at Southeast University and a video editor with 14+ months o
 - **Controversy & drama:** high-paced celebrity and royal family content.
  
 ## My Workflow
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" xmlns:c2pa="http://c2pa.org/manifest"><style>
- 
+
+<img width="1200" height="160" alt="workflow" src="https://github.com/user-attachments/assets/d1d6a0f6-688b-4acd-b1ad-35b917b5bd3a" />
+
 ## Tools
  
 ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square)
